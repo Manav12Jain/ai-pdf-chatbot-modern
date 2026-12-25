@@ -976,5 +976,3 @@ pgvector
 # 📄 License
 
 This project is intended for educational and personal development purposes.
-
-Add an appropriate open-source license if you decide to distribute the project publicly.
